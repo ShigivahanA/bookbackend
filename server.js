@@ -11,6 +11,9 @@ app.use(express.json());
 
 // Routes
 const bookingsRouter = require('./routes/bookings');
+app.get('/', (req, res) => {
+    res.json({ message: 'Sri Iyyappan Mandapam API Working', version: '1.0.0' });
+});
 app.use('/bookings', bookingsRouter);
 
 // Connect to MongoDB
